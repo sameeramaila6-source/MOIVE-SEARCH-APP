@@ -1,0 +1,21 @@
+movies = {
+    "RRR":        "2022 | Action/Drama | Rating: 8.0/10",
+    "Baahubali":  "2015 | Epic/Action  | Rating: 8.0/10",
+    "Kalki 2898": "2024 | Sci-Fi       | Rating: 7.5/10",
+    "Inception":  "2010 | Sci-Fi       | Rating: 8.8/10",
+    "Interstellar":"2014 | Adventure   | Rating: 8.7/10",
+    "Avengers":   "2012 | Superhero    | Rating: 8.0/10"
+}
+while True:
+    print("\n--- MOVIE SEARCH APP ---")
+    name = input("Enter movie name (or 'exit' to quit): ").strip()
+    if name.lower() == "exit":
+        print("Goodbye!")
+        break
+    found = False
+    for title, details in movies.items():
+        if name.lower() in title.lower():
+            print(f"{title} -> {details}")
+            found = True
+    if not found:
+        print("Movie not found!")
